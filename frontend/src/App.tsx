@@ -37,8 +37,8 @@ export function App() {
         <p className="eyebrow">ChronoRoute</p>
         <h1>Turn Timeline exports into animated travel videos.</h1>
         <p className="lede">
-          Privacy-first and free-first. Your Timeline data stays under your control.
-          This is the Phase 0 foundation build.
+          Privacy-first and free-first. Your Timeline data stays under your control. This is the
+          Phase 0 foundation build.
         </p>
       </header>
 
