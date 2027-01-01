@@ -59,9 +59,19 @@ Windows PowerShell (using the venv interpreter directly, no activation needed):
 
 ```powershell
 .\.venv\Scripts\python -m ruff check .
-.\.venv\Scripts\python -m mypy app
+.\.venv\Scripts\python -m ruff format --check .
+.\.venv\Scripts\python -m mypy app tests
 .\.venv\Scripts\python -m pytest -q
 ```
+
+## Helper scripts (`scripts/`)
+
+- **Start both servers locally (Windows):** `powershell -ExecutionPolicy Bypass -File scripts\dev.ps1` (opens backend and frontend in separate PowerShell windows; close them to stop).
+- **Start both servers locally (Linux/macOS):** `bash scripts/dev.sh` (`Ctrl+C` stops both).
+- **Run all quality gates:**
+  - Windows: `powershell -ExecutionPolicy Bypass -File scripts\verify.ps1`
+  - Linux/macOS: `bash scripts/verify.sh`
+- **Generate large synthetic fixture (on demand, gitignored):** `python scripts/generate_large_fixture.py --count 100000` (writes to `tmp/fixtures/`).
 
 ## Frontend (React + TypeScript + Vite)
 
@@ -78,14 +88,15 @@ Open `http://localhost:5173`. In dev mode Vite proxies `/api/*` to `VITE_API_TAR
 ### Frontend quality checks (from `frontend/`)
 
 ```bash
-npm run lint        # currently runs tsc --noEmit (ESLint setup in Session 2)
-npm run typecheck   # tsc --noEmit
-npm run test        # vitest run
-npm run build       # tsc -b && vite build
+npm run lint          # ESLint (flat config, react-hooks, typescript-eslint)
+npm run format:check  # Prettier check (npm run format to auto-format)
+npm run typecheck     # tsc --noEmit
+npm run test          # vitest run (jsdom + React Testing Library)
+npm run build         # tsc -b && vite build
 ```
 
-## Known scaffold notes (Session 1)
+## Known scaffold notes (Phase 0)
 
-- `npm run lint` currently performs strict TypeScript checking; ESLint/Prettier are scheduled for Session 2.
-- Frontend `npm audit` reported 3 dev-dependency vulnerabilities (1 moderate, 2 critical) via vitest/tinypool transitive packages; they affect the local test runner, not production runtime. Revisit dependency versions in Session 2 hardening.
+- Vitest was upgraded to v5 (and `jsdom` + React Testing Library added) in Session 2, which also resolved the earlier dev-dependency `npm audit` findings (`npm audit` now reports 0 vulnerabilities).
 - Starlette test client emits a deprecation warning recommending `httpx2` in this newer dependency set; tests still pass. Track upstream FastAPI/Starlette TestClient compatibility before switching.
+- `ffmpeg` is only required starting Phase 4; `scripts/dev.ps1` prints an informational reminder when `ffmpeg` is not on PATH.

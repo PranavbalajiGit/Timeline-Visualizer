@@ -8,6 +8,15 @@
 
 ---
 
+## Local developer quickstart
+
+- **Run all lint/format/type/test checks:** `powershell -ExecutionPolicy Bypass -File scripts\verify.ps1` (Windows) or `bash scripts/verify.sh` (Linux/macOS).
+- **Start frontend + backend together:** `powershell -ExecutionPolicy Bypass -File scripts\dev.ps1` (Windows) or `bash scripts/dev.sh` (Linux/macOS).
+- **Manual commands, prerequisites (Node, Python, FFmpeg for export), and environment variables:** see [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) and [`docs/TESTING.md`](docs/TESTING.md).
+- **Current implementation status and next work session:** see [`PROGRESS.md`](PROGRESS.md).
+
+---
+
 ## 1. Product vision
 
 ChronoRoute turns a user's location history into cinematic route animations.

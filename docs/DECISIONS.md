@@ -31,6 +31,23 @@ Record implementation decisions here so future sessions don't re-litigate them. 
 - **Why:** User requested standard developer-style branch naming (e.g., `feat/scaffold`).
 - **Impact:** Current branch renamed to `feat/scaffold`; future branches follow this format.
 
+## 2027-01-01 — Session 2 tooling, testing, and fixtures
+- **Decision:** Use ESLint 9 flat config (`typescript-eslint`, `react-hooks`, `react-refresh`) plus Prettier (`eslint-config-prettier` last to disable style conflicts). Backend uses `ruff check`, `ruff format --check`, `mypy app tests`, `pytest`.
+- **Why:** Standard, maintainable quality gates runnable via one command (`scripts/verify.ps1` / `scripts/verify.sh`).
+- **Impact:** `npm run lint` now runs real ESLint (not `tsc`); `npm run format:check` gates formatting.
+
+- **Decision:** Upgrade Vitest to `^5` (`5.1.2`) with `jsdom` + React Testing Library + `@testing-library/jest-dom`.
+- **Why:** `@testing-library/jest-dom@8` requires `vitest >=5 <6`; upgrading also eliminated the dev-dependency `npm audit` findings (0 vulnerabilities).
+- **Impact:** `src/smoke.test.ts` replaced with real component tests in `src/App.test.tsx`.
+
+- **Decision:** Demo dataset fixture (`fixtures/synthetic/demo_locations.json`) uses the legacy `locations` shape and routes through the real upload/parse path.
+- **Why:** Prevents special-case demo parsing logic in production code (README §16.2).
+- **Impact:** Demo button in Phase 2 will load the same upload flow as real files.
+
+- **Decision:** Treat `fixtures/legacy/*` and `fixtures/current/*` as candidate format approximations until verified against legally obtained sample structures.
+- **Why:** README forbids assuming undocumented Timeline schemas; committing real personal exports is forbidden.
+- **Impact:** `docs/TIMELINE_FORMATS.md` tracks open verification items; parser code stays adapter-based and schema-tolerant.
+
 <!-- Add new decisions below this line. Format:
 ## YYYY-MM-DD — Short title
 - **Decision:** ...
