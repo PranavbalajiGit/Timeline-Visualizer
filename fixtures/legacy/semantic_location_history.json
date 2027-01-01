@@ -1,0 +1,50 @@
+{
+  "timelineObjects": [
+    {
+      "placeVisit": {
+        "location": {
+          "latitudeE7": 130827000,
+          "longitudeE7": 802707000,
+          "name": "Synthetic Harbor Point",
+          "address": "0 Synthetic Way"
+        },
+        "duration": {
+          "startTimestamp": "2024-05-01T08:00:00Z",
+          "endTimestamp": "2024-05-01T09:15:00Z"
+        }
+      }
+    },
+    {
+      "activitySegment": {
+        "startLocation": {
+          "latitudeE7": 130827000,
+          "longitudeE7": 802707000
+        },
+        "endLocation": {
+          "latitudeE7": 130950000,
+          "longitudeE7": 803050000
+        },
+        "duration": {
+          "startTimestamp": "2024-05-01T09:15:00Z",
+          "endTimestamp": "2024-05-01T09:45:00Z"
+        },
+        "distance": 5200,
+        "activityType": "IN_PASSENGER_VEHICLE",
+        "confidence": 82
+      }
+    },
+    {
+      "activitySegment": {
+        "startLocation": {
+          "latitudeE7": 130950000,
+          "longitudeE7": 803050000
+        },
+        "duration": {
+          "startTimestamp": "2024-05-01T10:00:00Z",
+          "endTimestamp": "2024-05-01T10:30:00Z"
+        },
+        "activityType": "UNKNOWN"
+      }
+    }
+  ]
+}

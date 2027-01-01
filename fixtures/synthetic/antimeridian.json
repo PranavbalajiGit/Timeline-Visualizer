@@ -1,0 +1,6 @@
+{
+  "locations": [
+    { "latitudeE7": 37795000, "longitudeE7": 1799200000, "timestampMs": "1714550400000" },
+    { "latitudeE7": 37800000, "longitudeE7": -1798800000, "timestampMs": "1714550700000" }
+  ]
+}

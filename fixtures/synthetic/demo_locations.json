@@ -1,0 +1,20 @@
+{
+  "locations": [
+    { "latitudeE7": 130827000, "longitudeE7": 802707000, "accuracy": 14, "timestampMs": "1714550400000", "synthetic": true },
+    { "latitudeE7": 130860000, "longitudeE7": 802760000, "accuracy": 14, "timestampMs": "1714550700000", "synthetic": true },
+    { "latitudeE7": 130910000, "longitudeE7": 802850000, "accuracy": 18, "timestampMs": "1714551000000", "synthetic": true },
+    { "latitudeE7": 130980000, "longitudeE7": 802960000, "accuracy": 16, "timestampMs": "1714551300000", "synthetic": true },
+    { "latitudeE7": 131050000, "longitudeE7": 803040000, "accuracy": 12, "timestampMs": "1714551600000", "synthetic": true },
+
+    { "latitudeE7": 131050000, "longitudeE7": 803040000, "accuracy": 12, "timestampMs": "1714555200000", "synthetic": true },
+    { "latitudeE7": 130980000, "longitudeE7": 802950000, "accuracy": 16, "timestampMs": "1714555500000", "synthetic": true },
+    { "latitudeE7": 130890000, "longitudeE7": 802820000, "accuracy": 14, "timestampMs": "1714555800000", "synthetic": true },
+    { "latitudeE7": 130827000, "longitudeE7": 802707000, "accuracy": 12, "timestampMs": "1714556100000", "synthetic": true },
+
+    { "latitudeE7": 130827000, "longitudeE7": 802707000, "accuracy": 15, "timestampMs": "1714636800000", "synthetic": true },
+    { "latitudeE7": 130650000, "longitudeE7": 803900000, "accuracy": 20, "timestampMs": "1714640400000", "synthetic": true },
+    { "latitudeE7": 130200000, "longitudeE7": 805800000, "accuracy": 20, "timestampMs": "1714644000000", "synthetic": true },
+    { "latitudeE7": 129300000, "longitudeE7": 808100000, "accuracy": 22, "timestampMs": "1714647600000", "synthetic": true },
+    { "latitudeE7": 128000000, "longitudeE7": 811200000, "accuracy": 18, "timestampMs": "1714651200000", "synthetic": true }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "lat": "19.0760000",
+      "lng": "72.8777000",
+      "timestamp": "2024-05-02T09:00:00+05:30",
+      "accuracyMeters": 12,
+      "synthetic": true
+    },
+    {
+      "lat": "19.0820000",
+      "lng": "72.8810000",
+      "timestamp": "2024-05-02T03:35:00.000Z",
+      "accuracyMeters": 9,
+      "synthetic": true
+    },
+    {
+      "lat": "19.0950000",
+      "lng": "72.8920000",
+      "timestamp": "2024-05-02T03:30:00Z",
+      "accuracyMeters": 25,
+      "synthetic": true
+    },
+    {
+      "lat": "200.0000000",
+      "lng": "72.9000000",
+      "timestamp": "2024-05-02T03:40:00Z",
+      "synthetic": true
+    }
+  ]
+}

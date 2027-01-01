@@ -1,0 +1,24 @@
+{
+  "locations": [
+    {
+      "latitudeE7": null,
+      "longitudeE7": 802707000,
+      "timestampMs": "1714521600000"
+    },
+    {
+      "latitudeE7": 130827000,
+      "longitudeE7": null,
+      "timestampMs": "1714521660000"
+    },
+    {
+      "latitudeE7": 130827000,
+      "longitudeE7": 802707000,
+      "timestampMs": null
+    },
+    {
+      "latitudeE7": 130827000
+    },
+    "not_an_object",
+    null
+  ]
+}

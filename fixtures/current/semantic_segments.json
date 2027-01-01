@@ -1,0 +1,45 @@
+{
+  "semanticSegments": [
+    {
+      "startTime": "2024-05-03T06:00:00Z",
+      "endTime": "2024-05-03T06:30:00Z",
+      "visit": {
+        "topCandidate": {
+          "placeId": "SYNTHETIC_PLACE_A",
+          "probability": 0.91
+        }
+      }
+    },
+    {
+      "startTime": "2024-05-03T06:30:00Z",
+      "endTime": "2024-05-03T07:00:00Z",
+      "activity": {
+        "start": {
+          "latLng": "12.9716000,77.5946000"
+        },
+        "end": {
+          "latLng": "12.9950000,77.6200000"
+        },
+        "topCandidate": {
+          "type": "in car",
+          "probability": 0.78
+        }
+      },
+      "timelinePath": [
+        {
+          "point": "12.9750000,77.5980000"
+        },
+        {
+          "point": "12.9820000,77.6060000"
+        }
+      ]
+    },
+    {
+      "startTime": "2024-05-03T07:00:00Z",
+      "endTime": "2024-05-03T07:30:00Z",
+      "unrecognizedSegmentKind": {
+        "note": "synthetic unknown segment to exercise warning reporting"
+      }
+    }
+  ]
+}
